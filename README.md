@@ -63,25 +63,33 @@
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Projects
 
 <div align="center">
   <a href="https://github.com/gudtjq32450/re-fit">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=gudtjq32450&repo=re-fit&theme=tokyonight&hide_border=true" alt="RE:FIT" />
   </a>
-  <a href="https://github.com/gudtjq32450/CS-Study">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=gudtjq32450&repo=CS-Study&theme=tokyonight&hide_border=true" alt="CS-Study" />
+  <a href="https://github.com/gudtjq32450/ssafyday">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=gudtjq32450&repo=ssafyday&theme=tokyonight&hide_border=true" alt="ssafyday" />
   </a>
 </div>
 
 <br/>
 
-| Project | Description | Tech Stack |
-| :--- | :--- | :--- |
-| **[RE:FIT](https://github.com/gudtjq32450/re-fit)** | AI 기반 의류 커스터마이징 & 크라우드 펀딩 공동구매 플랫폼 | `Django` `DRF` `Vue.js` `RAG & AI Agent` |
-| **[CS-Study](https://github.com/gudtjq32450/CS-Study)** | 컴퓨터공학 핵심 전공 지식 및 백엔드/CS 면접 정리 | `CS` `Architecture` `Study` |
-| **[SSAFYPYTHON](https://github.com/gudtjq32450/SSAFYPYTHON)** | Python 알고리즘 및 SSAFY 문제 해결 아카이브 | `Python` `Algorithm` |
-| **[LikeLion](https://github.com/gudtjq32450/LikeLion)** | Python 기반 웹/백엔드 프로젝트 및 실습 아카이브 | `Python` `Web` |
+### 1. [RE:FIT](https://github.com/gudtjq32450/re-fit) — AI 기반 의류 커스터마이징 & 크라우드 펀딩 공동구매 플랫폼
+> **2인 팀 프로젝트** · `Django` `DRF` `Vue 3` `Pinia` `Three.js` `RAG & AI Agent` `Docker`
+- **AI 스타일 분석 & 디자인 생성:** 텍스트 프롬프트·착장 이미지를 분석해 스타일을 분류하고, RAG 및 Structured Output 기반으로 의류 시안을 생성하며 상표권 위조 방지(1·2차 탐지) 파이프라인을 설계했습니다.
+- **인터랙티브 3D 커스텀 스튜디오:** `Three.js` 기반 360° 회전·5종 채광 시뮬레이션·부위별 원단/파츠/사이즈(XS~3XL) 커스터마이징 및 실시간 예상 제작 단가 산출 기능을 연동했습니다.
+- **크라우드 펀딩 & 입찰 정산:** 선충전 예치금 기반 공동구매, 최소 인원 달성 시 공급업체 입찰 오픈 및 낙찰 차액 환급 플로우와 회원·커뮤니티 CRUD를 구현했습니다.
+
+### 2. [SSAFY 싸피데이 인물 맞추기 게임](https://github.com/gudtjq32450/ssafyday) — 실시간 레크리에이션 웹 애플리케이션
+> **개인 프로젝트** · `Python` `HTML/CSS/JS`
+- **데이터 파이프라인 자동화:** Python 스크립트로 500인 규모 인물 데이터셋 정제, 퀴즈 셔플, MC 진행용 Excel 정답표 자동 생성 파이프라인을 구축했습니다.
+- **무대·프로젝터 최적화 UI:** 1080p 환경에서 스크롤 없는 `100vh` 풀뷰 화면, 조 순서 랜덤 추첨 룰렛, 실패 시 즉시 토스·누적 가점(+2점) 로직 및 BGM·효과음을 구현했습니다.
+
+### 3. Study & Archive
+- **[CS-Study](https://github.com/gudtjq32450/CS-Study)** — 자료구조·네트워크 등 컴퓨터공학 핵심 전공 지식 및 백엔드 기술 면접 정리
+- **[SSAFYPYTHON](https://github.com/gudtjq32450/SSAFYPYTHON)** · **[LikeLion](https://github.com/gudtjq32450/LikeLion)** — Python 알고리즘 문제 해결 및 웹/백엔드 실습 아카이브
 
 ---
 
