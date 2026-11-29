@@ -66,6 +66,13 @@
 ## 🚀 Key Projects
 
 <div align="center">
+  <a href="https://github.com/gudtjq32450/GameLawLab">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=gudtjq32450&repo=GameLawLab&theme=tokyonight&hide_border=true" alt="GameLawLab" />
+  </a>
+  <a href="https://github.com/gudtjq32450/StudyPlanner">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=gudtjq32450&repo=StudyPlanner&theme=tokyonight&hide_border=true" alt="StudyPlanner" />
+  </a>
+  <br/>
   <a href="https://github.com/gudtjq32450/re-fit">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=gudtjq32450&repo=re-fit&theme=tokyonight&hide_border=true" alt="RE:FIT" />
   </a>
@@ -76,30 +83,37 @@
 
 <br/>
 
-### 1. [RE:FIT](https://github.com/gudtjq32450/re-fit) — AI 기반 의류 커스터마이징 & 크라우드 펀딩 공동구매 플랫폼
+### 1. [GameLawLab](https://github.com/gudtjq32450/GameLawLab) — 게임·IT 판례 및 현행 법령 교차 검증 RAG 서비스
+> **SSAFY AI Core Project 02** · `LangChain` `LangGraph` `ChromaDB` `OpenAI` `FastAPI` `Streamlit`
+- **이중 컬렉션 & 교차 검증 RAG:** 대법원 게임·IT 판례 130건(`precedent_meta`)과 국가법령정보센터 API·위키백과 문서(`external_docs`)를 ChromaDB에 분리 색인하여 구법·개정법 혼동 및 LLM 환각을 억제했습니다.
+- **검색·인용 파이프라인:** `RecursiveCharacterTextSplitter`(1000/200)와 `text-embedding-3-small`을 적용하고, `Similarity` 및 `MMR`(fetch_k=25, lambda=0.6) 검색과 3단계 프롬프트·`[근거 N]` 인용 파서를 구현했습니다.
+
+### 2. [StudyPlanner](https://github.com/gudtjq32450/StudyPlanner) — 다중 제약 조건 검증 LangGraph Re-planning 에이전트
+> **SSAFY AI Core Project 03** · `LangGraph` `FastAPI` `Vue 3` `SQLite` `YouTube / Yes24 / Kakao API`
+- **5노드 Re-planning 에이전트:** `analyze → plan → execute → judge → respond`(최대 3회 재계획) 구조로 가용 시간·복습 계수·예산·영상 길이 제약을 결정론적으로 검증합니다.
+- **실행 로깅 & 이상 진단:** `EventBus` 기반 `LoggingAgent`로 세션·노드·툴·리플랜 이벤트를 SQLite에 적재하고, 규칙 기반 이상 징후 평가 및 LLM 진단 파이프라인을 구축했습니다.
+
+### 3. [RE:FIT](https://github.com/gudtjq32450/re-fit) — AI 기반 의류 커스터마이징 & 크라우드 펀딩 공동구매 플랫폼
 > **2인 팀 프로젝트** · `Django` `DRF` `Vue 3` `Pinia` `Three.js` `RAG & AI Agent` `Docker`
 - **AI 스타일 분석 & 디자인 생성:** 텍스트 프롬프트·착장 이미지를 분석해 스타일을 분류하고, RAG 및 Structured Output 기반으로 의류 시안을 생성하며 상표권 위조 방지(1·2차 탐지) 파이프라인을 설계했습니다.
-- **인터랙티브 3D 커스텀 스튜디오:** `Three.js` 기반 360° 회전·5종 채광 시뮬레이션·부위별 원단/파츠/사이즈(XS~3XL) 커스터마이징 및 실시간 예상 제작 단가 산출 기능을 연동했습니다.
-- **크라우드 펀딩 & 입찰 정산:** 선충전 예치금 기반 공동구매, 최소 인원 달성 시 공급업체 입찰 오픈 및 낙찰 차액 환급 플로우와 회원·커뮤니티 CRUD를 구현했습니다.
+- **인터랙티브 3D 커스텀 스튜디오 & 펀딩:** `Three.js` 기반 360° 회전·채광 시뮬레이션·실시간 단가 산출과 선충전 예치 공구·공급업체 입찰·차액 환급 플로우를 구현했습니다.
 
-### 2. [멋쟁이사자처럼 — 슬쩍](https://github.com/gudtjq32450/LikeLion) — 가족 간 고민·조언 AI 대화 플랫폼
+### 4. [멋쟁이사자처럼 — 슬쩍](https://github.com/gudtjq32450/LikeLion) — 가족 간 고민·조언 AI 대화 플랫폼
 > **멋쟁이사자처럼 프로젝트** · `FastAPI` `SQLAlchemy` `SQLite` `React 19` `OpenAI / Gemini` `Web Speech API`
-- **AI 질문·답변 변환 파이프라인:** 자녀의 고민을 익명화된 일상 질문으로 변환(OpenAI Responses API + Gemini 장애 대비 및 로컬 폴백)하고, 부모의 답변을 따뜻한 말투로 다듬어 지혜 서재에 기록합니다.
-- **음성 인식(STT) & 모바일 빌드:** Web Speech API 기반 실시간 음성 답변 입력을 지원하며, FastAPI 백엔드·React 프론트엔드·Android APK(`슬쩍_debug.apk`)까지 엔드투엔드로 구현했습니다.
+- **AI 질문·답변 변환 & STT:** 자녀의 고민을 익명화된 일상 질문으로 변환(OpenAI + Gemini 폴백)하고, Web Speech API 실시간 음성 인식으로 부모의 답변을 입력받아 지혜 서재에 기록합니다.
 
-### 3. HMG Pleos Connect — StarLog (차량용 IVI 감성 주행·기억 아카이브)
+### 5. HMG Pleos Connect — StarLog (차량용 IVI 감성 주행·기억 아카이브)
 > **현대자동차그룹(HMG) Pleos 기반 프로젝트** · `Automotive UI/UX` `Pleos Connect` `3D Navigation`
-- **드라이빙 모드 아키텍처 설계:** 거점 성단 매크로 → 3D 줌인 → 90° 탑뷰 → 3D 쿼터뷰 지평선 별자리 연동으로 이어지는 4단계 주행 시나리오를 설계했습니다.
-- **차량 안전 규격 & 시스템 동기화:** 주행(Gear D) 시 시인성 중심의 글랜서블 뷰로 전환하고 정차(Gear P) 시 원형 기억 액자·인터랙티브 뷰를 활성화하는 안전 규격 분리 및 차량 앰비언트 라이트 동기화 구조를 정의했습니다.
+- 거점 성단 매크로 → 3D 줌인 → 90° 탑뷰 → 3D 쿼터뷰 지평선 별자리 연동 4단계 드라이빙 모드 아키텍처, 주행(D)/정차(P) 안전 규격 분리 및 차량 앰비언트 라이트 동기화 구조를 설계했습니다.
 
-### 4. 빅콘테스트 (BigContest) — 데이터 분석 & AI 모델링
+### 6. 빅콘테스트 (BigContest) — 데이터 분석 & AI 모델링
 > **데이터 분석 경진대회** · `Python` `Data Analysis` `Machine Learning / AI`
 - 공공·산업 데이터를 활용한 문제 정의, 전처리 및 피처 엔지니어링, 예측/추천 모델링 및 인사이트 도출을 수행했습니다.
 
-### 5. Other Projects & Study
+### 7. Archive & Study
+- **[ssafy-projects](https://github.com/gudtjq32450/ssafy-projects)** — SSAFY `01~10-pjt` & `startcamp-pjt` 풀스택·AI 아카이브 (`text-embedding-3-small` 코사인 유사도 추천 `10-pjt`, Django+FastAPI Proxy `07-pjt` 등 11개 프로젝트)
 - **[SSAFY 싸피데이](https://github.com/gudtjq32450/ssafyday)** — Python 500인 데이터셋 정제·셔플·MC 정답표 자동화 및 1080p 프로젝터 최적화 릴레이 인물 퀴즈 웹 앱
-- **[CS-Study](https://github.com/gudtjq32450/CS-Study)** — 자료구조·네트워크 등 컴퓨터공학 핵심 전공 지식 및 백엔드 기술 면접 정리
-- **[SSAFYPYTHON](https://github.com/gudtjq32450/SSAFYPYTHON)** — Python 알고리즘 및 SSAFY 문제 해결 아카이브
+- **[CS-Study](https://github.com/gudtjq32450/CS-Study)** · **[SSAFYPYTHON](https://github.com/gudtjq32450/SSAFYPYTHON)** — CS 핵심 전공 지식 및 Python 알고리즘 아카이브
 
 ---
 
